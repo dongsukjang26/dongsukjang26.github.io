@@ -17,7 +17,7 @@ related_posts: false
 
 This project is a personal hobby endeavor aimed at creating a system that allows users to upload their own tennis videos, which are then analyzed to distinguish between **forehand** and **backhand** motions. The system also provides accuracy feedback by comparing the user’s form to a standard reference and offers suggestions for improvement.
 
-To kickstart this project, I used practice videos of one of my favorite tennis players, **Carlos Alcaraz**. Using these videos, I extracted joint positions, manually labeled the motions, and trained a model to classify each movement. 
+To kickstart this project, I used practice videos of one of my favorite tennis players, **Carlos Alcaraz**. Using these videos, I extracted joint positions, manually labeled the motions, and trained a model to classify each movement.
 
 ---
 
@@ -181,7 +181,6 @@ y_test_tensor = torch.tensor(y_test, dtype=torch.long)
 
 I implemented an LSTM model, structured to analyze sequences of poses and classify each segment as either a forehand or a backhand based on the final frame in each sequence.
 
-
 ```python
 
 import torch.nn as nn
@@ -257,7 +256,7 @@ output_video_path = "/content/drive/My Drive/tennis/[3]annotated_video.mp4"
 
 cap = cv2.VideoCapture(video_path)
 fourcc = cv2.VideoWriter_fourcc(*'mp4v')
-out = cv2.VideoWriter(output_video_path, fourcc, cap.get(cv2.CAP_PROP_FPS), 
+out = cv2.VideoWriter(output_video_path, fourcc, cap.get(cv2.CAP_PROP_FPS),
                       (int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))))
 
 # Annotate video with predictions

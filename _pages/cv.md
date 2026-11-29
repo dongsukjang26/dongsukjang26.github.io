@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 3
-description: 
+description:
 ---
 
 <!-- <div style="text-align: center; margin-bottom: 20px;">
