@@ -2,14 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: Master's Candidate @ <a href='https://medinfolab.snu.ac.kr/'>SNU MedINFO Lab</a> | Previously @ <a href='https://nlp.cs.yale.edu/'>YaleNLP</a>
+subtitle: Researcher @ Chung-Ang University Hospital | Previously @ <a href='https://medinfolab.snu.ac.kr/'>SNU MedINFO Lab</a> and <a href='https://nlp.cs.yale.edu/'>YaleNLP</a>
 
 profile:
   align: right
   image: profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Seoul National University</p>
+    <p>Chung-Ang University Hospital</p>
     <p>Seoul, South Korea</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -26,14 +26,18 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-😁 Welcome! I finished my Master's at Seoul National University in the [MEDINFO Lab](https://medinfolab.snu.ac.kr/), where I am fortunate to be advised by Professor [Jinwook Choi](https://scholar.google.com/citations?user=At673E8AAAAJ&hl=en). I was also a visiting student at Yale University in the [YaleNLP](https://nlp.cs.yale.edu/), advised by Professor [Arman Cohan](https://scholar.google.com/citations?user=baI7IY0AAAAJ&hl=en).
+😁 Welcome! I am a researcher at Chung-Ang University Hospital, where I build and evaluate LLM agents that help clinicians retrieve research cohorts from the hospital's clinical data warehouse. I received my M.S. from Seoul National University in the [MEDINFO Lab](https://medinfolab.snu.ac.kr/), advised by Professor [Jinwook Choi](https://scholar.google.com/citations?user=At673E8AAAAJ&hl=en), and spent a year as a visiting student in [YaleNLP](https://nlp.cs.yale.edu/) at Yale University, advised by Professor [Arman Cohan](https://scholar.google.com/citations?user=baI7IY0AAAAJ&hl=en).
 
-My primary research interests lie in **AI for Medicine and Healthcare**, with a focus on **RAG**, **Reasoning**, **Agents**, and **Multimodal AI**. In my spare time, I enjoy working on personal projects such as developing a vision-based Tennis AI coaching system and a book translation agent.
+My research asks **why and when AI models fail in clinical use**, and how to build evaluations and methods that expose and fix those failures. I am especially interested in three directions:
 
-My journey into AI began during my undergraduate studies in **Integrative Biotechnology** at [Sungkyunkwan University](https://en.wikipedia.org/wiki/Sungkyunkwan_University). An introductory AI course opened my eyes to the world of **deep learning** and **machine learning**, and I've been captivated by this field ever since.
+- **Evidence set selection for medical RAG.** Most rerankers rank passages by relevance alone, but complex clinical questions need a set of complementary, non-redundant evidence. I am building a physician-annotated benchmark of sufficient evidence sets and developing selectors that optimize directly for the factual completeness of the final answer.
+- **Real-world evaluation of clinical data agents.** Existing benchmarks test agents on public or simulated records with exact-match scores. Building on CDWAgent, my clinician-in-the-loop cohort agent, I want to evaluate agents across hospitals on the OMOP Common Data Model, measuring local-code retrieval, research usability, and whether agents report the variables they leave out.
+- **Multimodal models for longitudinal clinical reasoning.** Radiologists compare current images with prior scans and the patient's history. I want to test whether vision-language models detect clinically meaningful change over time, and whether patient history pulls them toward a diagnosis the image does not support.
+
+Long term, I want to help build a science of clinical AI evaluation, so that AI tools earn trust in hospitals the way new drugs do: through rigorous testing on the populations and workflows they will actually serve.
+
+My path into AI began during my undergraduate studies in **Integrative Biotechnology** at [Sungkyunkwan University](https://en.wikipedia.org/wiki/Sungkyunkwan_University), where an introductory AI course drew me into deep learning and machine learning.
 
 One of the most significant turning points in my life was my time in the [**KATUSA (Korean Augmentation to the United States Army)**](https://en.wikipedia.org/wiki/Korean_Augmentation_to_the_United_States_Army). It was during military service that I discovered my love for reading after picking up **Higashino Keigo's** [_"The Miracles of the Namiya General Store"_](https://en.wikipedia.org/wiki/Miracles_of_the_Namiya_General_Store). This marked the beginning of a new routine: daily journaling, reading books, and working out—habits that dramatically changed the direction of my life.
 
-In the future, I aspire to make **AI** a powerful tool that seamlessly integrates into our daily lives, much like **elevators** in modern buildings—something that enhances convenience and efficiency, though not always noticed. I hope to build something that will make AI a positive force for as many people as possible.
-
-In my spare time, you'll find me enjoying **weightlifting**, **tennis**, or **reading**—my favorite ways to unwind and stay balanced. 🎾
+Outside research, I enjoy **tennis**, **reading**, and **video games**. 🎾
